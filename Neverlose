@@ -89,7 +89,7 @@ local Window = Fluent:CreateWindow({
     Title = "Neverlose",
     SubTitle = "Script Made By Neverlose",
     TabWidth = 160,
-    Size = UDim2.fromOffset(520, 420),
+    Size = UDim2.fromOffset(450, 350),
     Acrylic = true,
     Theme = "Aqua",
     MinimizeKey = Enum.KeyCode.K -- Used when theres no MinimizeKeybind
@@ -558,7 +558,7 @@ if device == "Mobile" then
             Content = "React Functions"
         })
 
-        local BetterReact1 = Tabs.ReachReact:AddToggle("BetterReact1", {Title = "Better React 1", Default = false })
+        local BetterReact1 = Tabs.ReachReact:AddToggle("BetterReact1", {Title = "Alz React", Default = false })
 
         BetterReact1:OnChanged(function()
             local arg = Options.BetterReact1.Value
@@ -597,7 +597,7 @@ if device == "Mobile" then
                 end
         end)
 
-        local BetterReact2 = Tabs.ReachReact:AddToggle("BetterReact2", {Title = "Better React 2", Default = false })
+        local BetterReact2 = Tabs.ReachReact:AddToggle("BetterReact2", {Title = "Abz React", Default = false })
 
         BetterReact2:OnChanged(function()
             local arg = Options.BetterReact2.Value
